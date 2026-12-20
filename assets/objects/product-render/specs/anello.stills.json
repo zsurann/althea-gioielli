@@ -1,0 +1,52 @@
+{
+ "id": "anello",
+ "made": "2026-12-20T15:08:23.494Z",
+ "px": 1100,
+ "grounds": [
+  "dark"
+ ],
+ "colors": [
+  "giallo",
+  "rosa",
+  "bianco"
+ ],
+ "variants": {
+  "three-quarter": {
+   "view": "three-quarter",
+   "scene": null,
+   "off": false,
+   "grounds": [
+    "dark"
+   ],
+   "stills": {
+    "dark": {
+     "giallo": {
+      "file": "stills/anello-three-quarter-giallo-dark.webp",
+      "half": "stills/anello-three-quarter-giallo-dark-half.webp",
+      "w": 866,
+      "h": 1183
+     },
+     "rosa": {
+      "file": "stills/anello-three-quarter-rosa-dark.webp",
+      "half": "stills/anello-three-quarter-rosa-dark-half.webp",
+      "w": 866,
+      "h": 1183
+     },
+     "bianco": {
+      "file": "stills/anello-three-quarter-bianco-dark.webp",
+      "half": "stills/anello-three-quarter-bianco-dark-half.webp",
+      "w": 866,
+      "h": 1183
+     }
+    }
+   },
+   "box": [
+    0.0069,
+    0.0051,
+    0.9307,
+    0.9417
+   ],
+   "px": 1100
+  }
+ }
+}

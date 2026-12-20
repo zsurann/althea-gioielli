@@ -1,0 +1,37 @@
+{
+  "id": "anello",
+  "name": "Anello solitario",
+  "label": "Anello solitario in oro con diamante centrale, visto da tre quarti",
+  "units": "cm",
+  "angle": -38,
+  "turn": { "mode": "sway", "amp": 26, "period": 22 },
+  "camera": { "elev": 18 },
+  "colors": [
+    { "id": "giallo", "name": "Oro giallo 18 carati", "accent": "#c9a24b" },
+    { "id": "rosa", "name": "Oro rosa 18 carati", "accent": "#d99a76" },
+    { "id": "bianco", "name": "Oro bianco 18 carati", "accent": "#d8d5cd" }
+  ],
+  "views": {
+    "detail-gemma": { "part": ["gemma", "prong*", "testina"], "angle": -42, "elev": 28, "margin": 1.35, "cover": 2 }
+  },
+  "supports": ["three-quarter", "side", "front", "detail-gemma"],
+  "make": { "variants": ["three-quarter"], "grounds": ["dark"], "px": 1100 },
+  "materials": {
+    "oro": { "kind": "paint", "color": "accent", "finish": "gloss" },
+    "chrome": { "kind": "chrome" },
+    "gemma": { "kind": "chrome", "glow": 0.15 }
+  },
+  "parts": [
+    { "name": "fascetta", "type": "torus", "at": [0, 1.11, 0], "R": 1.0, "r": 0.11, "rot": [90, 0, 0], "mat": "oro" },
+    { "name": "testina", "type": "cylinder", "at": [0, 2.18, 0], "r": 0.34, "h": 0.12, "round": 0.03, "mat": "oro" },
+    { "name": "gemma", "type": "ellipsoid", "at": [0, 2.38, 0], "size": [0.62, 0.34, 0.62], "mat": "gemma" },
+    { "name": "prong 1", "type": "tube", "from": [0.27, 2.22, 0.27], "to": [0.25, 2.48, 0.25], "r": 0.035, "mat": "oro" },
+    { "name": "prong 2", "type": "tube", "from": [-0.27, 2.22, 0.27], "to": [-0.25, 2.48, 0.25], "r": 0.035, "mat": "oro" },
+    { "name": "prong 3", "type": "tube", "from": [0.27, 2.22, -0.27], "to": [0.25, 2.48, -0.25], "r": 0.035, "mat": "oro" },
+    { "name": "prong 4", "type": "tube", "from": [-0.27, 2.22, -0.27], "to": [-0.25, 2.48, -0.25], "r": 0.035, "mat": "oro" },
+    { "name": "pietra laterale 1", "type": "sphere", "at": [0.64, 1.88, 0.08], "r": 0.065, "mat": "gemma" },
+    { "name": "pietra laterale 2", "type": "sphere", "at": [0.26, 2.08, 0.08], "r": 0.065, "mat": "gemma" },
+    { "name": "pietra laterale 3", "type": "sphere", "at": [-0.26, 2.08, 0.08], "r": 0.065, "mat": "gemma" },
+    { "name": "pietra laterale 4", "type": "sphere", "at": [-0.64, 1.88, 0.08], "r": 0.065, "mat": "gemma" }
+  ]
+}
